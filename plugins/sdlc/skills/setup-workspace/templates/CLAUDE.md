@@ -133,7 +133,7 @@ Each repo's `bootstrap.md` lists only the skills specific to that repo under
 `sdlc:security-review`, `sdlc:test-authoring`, `sdlc:bug-fix`, `sdlc:spike`,
 `sdlc:raise-pr`, `sdlc:release`, `sdlc:hotfix`, `sdlc:incident-triage`,
 `sdlc:adr`, `sdlc:handover`, `sdlc:env-verification`, `sdlc:config-change`,
-`sdlc:telemetry-query` —
+`sdlc:telemetry-query`, `sdlc:claim-audit`, `sdlc:persona-review` —
 apply to every repo and are not repeated there.
 
 Current skills:
@@ -157,6 +157,10 @@ Current skills:
 - `sdlc:bug-fix` — diagnose and fix a defect with a minimal change and a
   regression test.
 - `sdlc:code-review` — read-only review pass over a change before it merges.
+- `sdlc:claim-audit` — check every factual claim in a text against evidence
+  before it is published.
+- `sdlc:persona-review` — independent persona reviews of finished work, then one
+  lead that verifies the findings and writes decisions.
 - `sdlc:test-authoring` — add or expand tests around existing code.
 - `sdlc:env-verification` — verify a delivered ticket in a deployed
   environment: AC-to-code check, prerequisites, manual test plan,

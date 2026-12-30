@@ -3,6 +3,14 @@
 Semantic versions. Patch: wording or trigger fixes. Minor: a new step or skill.
 Major: a renamed skill or a changed workspace layout.
 
+## 0.4.0 — 2026-12-03
+- New skill: `claim-audit` — read-only check of each factual claim against a
+  file, line and commit, with true replacement text.
+- New skill: `persona-review` — independent read-only personas with a shared
+  brief, then a lead that verifies findings and writes decisions; runs
+  `claim-audit` first.
+- CLAUDE.md template and READMEs list both; README skill counts corrected.
+
 ## 0.3.0 — 2026-11-27
 - New skill: `telemetry-query` — read-only telemetry/log investigation for a
   deployed environment (coverage and sampling check, failing operation end to

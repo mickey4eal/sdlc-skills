@@ -1,6 +1,6 @@
 # sdlc — gated SDLC workflows for Claude Code
 
-A Claude Code plugin of 28 skills that run engineering work through a fixed,
+A Claude Code plugin of 31 skills that run engineering work through a fixed,
 approval-gated workflow: understand the repo first, propose before writing, one
 step at a time, the human runs builds and tests, and context docs are kept up
 to date after every ticket.
@@ -64,6 +64,8 @@ offer to run `/sdlc:setup-workspace` if none is found.
 | Review | `code-review` | Read-only review with ranked findings |
 | | `security-review` | Read-only security review |
 | | `perf-investigation` | Measurement-first performance fix |
+| | `claim-audit` | Check every claim in a text against evidence |
+| | `persona-review` | Independent persona reviews, then one lead's decisions |
 | Delivery | `raise-pr` | Scope checks and PR description; creates it only if the working agreement allows |
 | | `release` | Release notes, deployment order, checklist |
 | | `env-verification` | Verify a delivered ticket in an environment; human runs the cases |
